@@ -1,4 +1,4 @@
-# 3D Wave Website
+# Echo Wave
 
 A modern website template with a 3D moving wave background, smooth scrolling, and hover effects. Built with **React**, **Vite**, **Three.js**, **GSAP**, and **Lenis**.
 
